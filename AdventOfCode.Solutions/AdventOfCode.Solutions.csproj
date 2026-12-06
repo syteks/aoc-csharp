@@ -10,8 +10,4 @@
       <ProjectReference Include="..\AdventOfCode.Core\AdventOfCode.Core.csproj" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="2015\Inputs\" />
-    </ItemGroup>
-
 </Project>
